@@ -65,6 +65,17 @@ $\mathbf{ang\_acc} = I^{-1} (\mathbf{\tau} - \omega \times (I \omega))$
 - angular damping: $|\omega| \omega_i$
 - rotor torque contributions (roll/pitch/yaw) from squared inputs
 
+## Results
+
+From the saved outputs of `final.ipynb` (31-term physics-informed library, 956 real flight samples):
+
+| Dataset | R² (acceleration and angular acceleration) |
+|---|---|
+| Real flight data | 0.825 |
+| Synthetic flight data | 0.925 |
+
+Each of the six equations (3 linear and 3 angular accelerations) keeps only 1 to 8 of the 31 candidate terms. Plots of convergence, residuals and gravity terms are in `figures/`.
+
 ## How to use
 
 1. Run `synthetic.ipynb` first to reproduce the synthetic dataset.
